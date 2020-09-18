@@ -1,1 +1,1 @@
-Welcome to the samplewiki wiki!
+Welcome to the sample wiki wiki!
